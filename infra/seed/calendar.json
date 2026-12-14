@@ -1,0 +1,56 @@
+[
+  {
+    "event_id": "EVT-0001",
+    "title": "New hire onboarding",
+    "start_time": "2026-01-05T02:00:00.000Z",
+    "end_time": "2026-01-05T05:00:00.000Z",
+    "location": "Singapore",
+    "created_at": "2026-01-02T02:00:00.000Z",
+    "updated_at": "2026-01-02T02:00:00.000Z"
+  },
+  {
+    "event_id": "EVT-0002",
+    "title": "Sprint planning",
+    "start_time": "2026-02-03T03:00:00.000Z",
+    "end_time": "2026-02-03T04:00:00.000Z",
+    "location": "Ho Chi Minh City",
+    "created_at": "2026-02-02T01:30:00.000Z",
+    "updated_at": "2026-02-02T01:30:00.000Z"
+  },
+  {
+    "event_id": "EVT-0003",
+    "title": "Company all-hands",
+    "start_time": "2026-03-27T08:00:00.000Z",
+    "end_time": "2026-03-27T09:30:00.000Z",
+    "location": "Online",
+    "created_at": "2026-03-01T02:00:00.000Z",
+    "updated_at": "2026-03-01T02:00:00.000Z"
+  },
+  {
+    "event_id": "EVT-0004",
+    "title": "Interview: Senior Backend Engineer",
+    "start_time": "2026-04-14T02:00:00.000Z",
+    "end_time": "2026-04-14T03:00:00.000Z",
+    "location": "Singapore",
+    "created_at": "2026-04-07T02:00:00.000Z",
+    "updated_at": "2026-04-07T02:00:00.000Z"
+  },
+  {
+    "event_id": "EVT-0005",
+    "title": "Benefits Q&A session",
+    "start_time": "2026-02-10T06:00:00.000Z",
+    "end_time": "2026-02-10T07:00:00.000Z",
+    "location": "Hanoi",
+    "created_at": "2026-02-05T03:00:00.000Z",
+    "updated_at": "2026-02-05T03:00:00.000Z"
+  },
+  {
+    "event_id": "EVT-0006",
+    "title": "Team lunch",
+    "start_time": "2026-04-24T05:00:00.000Z",
+    "end_time": "2026-04-24T06:30:00.000Z",
+    "location": "Ho Chi Minh City",
+    "created_at": "2026-04-15T02:00:00.000Z",
+    "updated_at": "2026-04-15T02:00:00.000Z"
+  }
+]

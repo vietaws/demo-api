@@ -3,7 +3,7 @@
 // remembers the type that worked, and renews the Session when the token is about to expire.
 // Never log or put tokens, headers, or settings values in error messages.
 
-import { loadSettings, TOKEN_TYPE_KEY } from './config.js';
+import { loadSettings, TOKEN_TYPE_KEY } from './settings.js';
 import { loadSession, saveSession, renewSession, isExpiring } from './auth.js';
 
 const TOKEN_TYPES = ['id', 'access'];

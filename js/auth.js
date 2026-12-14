@@ -1,5 +1,6 @@
 // Cognito sign-in, token renewal, and Session storage.
-// Calls the Cognito user pool API directly (InitiateAuth) with SECRET_HASH computed in the browser.
+// Calls the Cognito user pool API directly (InitiateAuth). When a client secret is configured,
+// SECRET_HASH is computed in the browser; app clients without a secret omit it.
 // Never log or persist the password, tokens, or client secret here. signIn/renewSession return a
 // Session; the caller decides when to save it.
 
@@ -208,16 +209,19 @@ function buildSession(result, previous, enteredUsername) {
   return session;
 }
 
+/** True when settings carry a non-empty client secret (app clients without a secret omit SECRET_HASH). */
+function hasClientSecret(settings) {
+  return String((settings && settings.clientSecret) ?? '') !== '';
+}
+
 /** USER_PASSWORD_AUTH. Returns a Session; does not store it. Throws AuthError. */
 export async function signIn(settings, username, password, fetchFn = globalThis.fetch) {
   const user = String(username ?? '').trim();
-  const hash = await secretHash(settings.clientSecret, user, settings.clientId);
-  const result = await initiateAuth(
-    settings,
-    'USER_PASSWORD_AUTH',
-    { USERNAME: user, PASSWORD: String(password ?? ''), SECRET_HASH: hash },
-    fetchFn,
-  );
+  const params = { USERNAME: user, PASSWORD: String(password ?? '') };
+  if (hasClientSecret(settings)) {
+    params.SECRET_HASH = await secretHash(settings.clientSecret, user, settings.clientId);
+  }
+  const result = await initiateAuth(settings, 'USER_PASSWORD_AUTH', params, fetchFn);
   return buildSession(result, null, user);
 }
 
@@ -226,13 +230,11 @@ export async function renewSession(settings, session, fetchFn = globalThis.fetch
   if (!session || !session.refreshToken) throw new AuthError('NoRefreshToken', 'Your session has expired. Sign in again.');
   const { id, access } = claimsOf(session);
   const hashUser = cognitoUsername(id, access, session.username);
-  const hash = await secretHash(settings.clientSecret, hashUser, settings.clientId);
-  const result = await initiateAuth(
-    settings,
-    'REFRESH_TOKEN_AUTH',
-    { REFRESH_TOKEN: session.refreshToken, SECRET_HASH: hash },
-    fetchFn,
-  );
+  const params = { REFRESH_TOKEN: session.refreshToken };
+  if (hasClientSecret(settings)) {
+    params.SECRET_HASH = await secretHash(settings.clientSecret, hashUser, settings.clientId);
+  }
+  const result = await initiateAuth(settings, 'REFRESH_TOKEN_AUTH', params, fetchFn);
   return buildSession(result, { ...session, username: hashUser }, hashUser);
 }
 

@@ -1,0 +1,79 @@
+[
+  {
+    "request_id": "TO-0001",
+    "employee_id": "EMP-0001",
+    "type": "annual",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-20",
+    "reason": "Lunar New Year family trip",
+    "status": "approved",
+    "created_at": "2026-01-20T02:00:00.000Z",
+    "updated_at": "2026-01-22T03:00:00.000Z"
+  },
+  {
+    "request_id": "TO-0002",
+    "employee_id": "EMP-0001",
+    "type": "sick",
+    "start_date": "2026-03-09",
+    "end_date": "2026-03-10",
+    "reason": "Flu",
+    "status": "approved",
+    "created_at": "2026-03-09T01:00:00.000Z",
+    "updated_at": "2026-03-09T04:00:00.000Z"
+  },
+  {
+    "request_id": "TO-0003",
+    "employee_id": "EMP-0001",
+    "type": "personal",
+    "start_date": "2026-06-05",
+    "end_date": "2026-06-05",
+    "reason": "Moving to a new apartment",
+    "status": "pending",
+    "created_at": "2026-04-01T02:00:00.000Z",
+    "updated_at": "2026-04-01T02:00:00.000Z"
+  },
+  {
+    "request_id": "TO-0004",
+    "employee_id": "EMP-0002",
+    "type": "annual",
+    "start_date": "2026-04-27",
+    "end_date": "2026-04-30",
+    "reason": "Holiday in Da Nang",
+    "status": "approved",
+    "created_at": "2026-03-15T03:00:00.000Z",
+    "updated_at": "2026-03-16T03:00:00.000Z"
+  },
+  {
+    "request_id": "TO-0005",
+    "employee_id": "EMP-0003",
+    "type": "personal",
+    "start_date": "2026-05-11",
+    "end_date": "2026-05-12",
+    "reason": "Family event",
+    "status": "rejected",
+    "created_at": "2026-04-02T04:00:00.000Z",
+    "updated_at": "2026-04-03T04:00:00.000Z"
+  },
+  {
+    "request_id": "TO-0006",
+    "employee_id": "EMP-0005",
+    "type": "annual",
+    "start_date": "2026-07-13",
+    "end_date": "2026-07-17",
+    "reason": "Summer vacation",
+    "status": "pending",
+    "created_at": "2026-04-10T05:00:00.000Z",
+    "updated_at": "2026-04-10T05:00:00.000Z"
+  },
+  {
+    "request_id": "TO-0007",
+    "employee_id": "EMP-0006",
+    "type": "sick",
+    "start_date": "2026-03-23",
+    "end_date": "2026-03-23",
+    "reason": "Dental appointment",
+    "status": "approved",
+    "created_at": "2026-03-20T06:00:00.000Z",
+    "updated_at": "2026-03-20T08:00:00.000Z"
+  }
+]

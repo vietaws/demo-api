@@ -1,4 +1,4 @@
-// Unit tests for js/config.js. Dummy values only; never real connection details.
+// Unit tests for js/settings.js. Dummy values only; never real connection details.
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import {
@@ -9,7 +9,7 @@ import {
   loadSettings,
   saveSettings,
   clearSettings,
-} from '../js/config.js';
+} from '../js/settings.js';
 
 function memoryStorage(initial = {}) {
   const data = new Map(Object.entries(initial));
@@ -83,15 +83,23 @@ describe('validateSettings: region', () => {
 });
 
 describe('validateSettings: Client ID and Client Secret', () => {
-  for (const field of ['clientId', 'clientSecret']) {
-    for (const v of ['', '   ', '\t\n', undefined, null]) {
-      test(`rejects ${field} = ${JSON.stringify(v)}`, () => {
-        const r = validateSettings({ ...VALID, [field]: v });
-        assert.equal(r.valid, false);
-        assert.ok(r.errors[field]);
-        assert.deepEqual(Object.keys(r.errors), [field]);
-      });
-    }
+  for (const v of ['', '   ', '\t\n', undefined, null]) {
+    test(`rejects clientId = ${JSON.stringify(v)}`, () => {
+      const r = validateSettings({ ...VALID, clientId: v });
+      assert.equal(r.valid, false);
+      assert.ok(r.errors.clientId);
+      assert.deepEqual(Object.keys(r.errors), ['clientId']);
+    });
+  }
+
+  // Requirement 22.8: the client secret is optional.
+  for (const v of ['', '   ', '\t\n', undefined, null]) {
+    test(`accepts clientSecret = ${JSON.stringify(v)} as empty`, () => {
+      const r = validateSettings({ ...VALID, clientSecret: v });
+      assert.equal(r.valid, true);
+      assert.deepEqual(r.errors, {});
+      assert.equal(r.value.clientSecret, '');
+    });
   }
 
   test('trims surrounding whitespace', () => {
@@ -175,7 +183,7 @@ describe('saveSettings / loadSettings / clearSettings', () => {
       () => saveSettings({ ...VALID, apiBaseUrl: 'http://x.example.com', clientSecret: '' }, storage),
       (err) => {
         assert.ok(err.errors.apiBaseUrl);
-        assert.ok(err.errors.clientSecret);
+        assert.equal(err.errors.clientSecret, undefined);
         return true;
       },
     );

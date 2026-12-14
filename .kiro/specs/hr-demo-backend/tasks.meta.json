@@ -1,0 +1,1276 @@
+{
+  "pbtResults": {
+    "1.4 Write property test for `loadSettings` precedence in `tests/settings.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265328872
+    },
+    "1.5 Write property test for `SECRET_HASH` presence in `tests/auth-secret.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265337515
+    },
+    "3.7 Write property test for list contents in `tests/backend-crud-list.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265726074
+    },
+    "3.19 Write property test for delete in `tests/backend-crud-delete.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265739562
+    },
+    "3.16 Write property test for update merge in `tests/backend-crud-update.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265740010
+    },
+    "3.12 Write property test for create in `tests/backend-crud-create.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265743010
+    },
+    "3.6 Write property test for the response envelope in `tests/backend-crud-errors.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265876743
+    },
+    "3.13 Write property test for the create/read round-trip in `tests/backend-crud-create.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265934448
+    },
+    "3.17 Write property test for update idempotence in `tests/backend-crud-update.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265935633
+    },
+    "3.8 Write property test for employees pagination in `tests/backend-crud-list.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265941509
+    },
+    "3.20 Write property test for unsupported methods in `tests/backend-crud-errors.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797265966809
+    },
+    "3.14 Write property test for missing required fields in `tests/backend-crud-create.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266024642
+    },
+    "3.18 Write property test for update of a missing ID in `tests/backend-crud-update.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266028029
+    },
+    "3.21 Write property test for no token or stack leakage in `tests/backend-crud-errors.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266039284
+    },
+    "3.9 Write property test for invalid list parameters in `tests/backend-crud-list.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266042371
+    },
+    "3.10 Write property test for get of a missing item in `tests/backend-crud-list.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266093716
+    },
+    "3.15 Write property test for non-object bodies in `tests/backend-crud-create.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266101803
+    },
+    "4.7 Write property test for comment appending in `tests/backend-comments.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266397122
+    },
+    "4.5 Write property test for the balance computation in `tests/backend-balance.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266407455
+    },
+    "4.6 Write property test for non-approved items in `tests/backend-balance.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266463985
+    },
+    "4.8 Write property test for invalid comments in `tests/backend-comments.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266486330
+    },
+    "6.4 Write property test for converter batching in `tests/backend-ddb-json.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266736379
+    },
+    "6.5 Write property test for the attribute-value round-trip in `tests/backend-ddb-json.test.mjs`": {
+      "status": "passed",
+      "lastRunTimestamp": 1797266786645
+    }
+  },
+  "executionHistory": {
+    "1.1 Create `js/settings.js` and regenerate `js/config.js`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153953
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265163107
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265232095
+      }
+    ],
+    "1.2 Update settings imports and label the client secret as optional": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153954
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265235667
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265287626
+      }
+    ],
+    "1.3 Make `SECRET_HASH` conditional in `js/auth.js`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153956
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265163829
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265232785
+      }
+    ],
+    "1.4 Write property test for `loadSettings` precedence in `tests/settings.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153958
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265290836
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265348599
+      }
+    ],
+    "1.5 Write property test for `SECRET_HASH` presence in `tests/auth-secret.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153960
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265291652
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265349324
+      }
+    ],
+    "2. Checkpoint: frontend still green": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153962
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265352391
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265372451
+      }
+    ],
+    "3.1 Create `infra/lambda/entities.mjs` (Entity_Registry)": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153963
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265376548
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265543952
+      }
+    ],
+    "3.2 Create `infra/lambda/lib/http.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153964
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265377557
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265544947
+      }
+    ],
+    "3.3 Create test helpers `tests/helpers/fake-db.mjs` and `tests/helpers/prng.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153965
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265378002
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265545561
+      }
+    ],
+    "3.4 Create `infra/lambda/lib/crud.mjs` with `createCrudHandler(entityConfig, db, opts)`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153966
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265548648
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265669657
+      }
+    ],
+    "3.5 Write registry unit tests in `tests/backend-registry.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153968
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265549350
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265670329
+      }
+    ],
+    "3.6 Write property test for the response envelope in `tests/backend-crud-errors.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153969
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265674516
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265893544
+      }
+    ],
+    "3.7 Write property test for list contents in `tests/backend-crud-list.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153970
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265675517
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265894050
+      }
+    ],
+    "3.8 Write property test for employees pagination in `tests/backend-crud-list.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153983
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265901341
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265977682
+      }
+    ],
+    "3.9 Write property test for invalid list parameters in `tests/backend-crud-list.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153984
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265984110
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266052957
+      }
+    ],
+    "3.10 Write property test for get of a missing item in `tests/backend-crud-list.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153987
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266059422
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266111365
+      }
+    ],
+    "3.11 Write unit test for the default page size in `tests/backend-crud-list.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153988
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266118863
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266154351
+      }
+    ],
+    "3.12 Write property test for create in `tests/backend-crud-create.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153990
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265676506
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265895548
+      }
+    ],
+    "3.13 Write property test for the create/read round-trip in `tests/backend-crud-create.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153991
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265902833
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265978686
+      }
+    ],
+    "3.14 Write property test for missing required fields in `tests/backend-crud-create.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153993
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265985101
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266053957
+      }
+    ],
+    "3.15 Write property test for non-object bodies in `tests/backend-crud-create.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153994
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266060418
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266112368
+      }
+    ],
+    "3.16 Write property test for update merge in `tests/backend-crud-update.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153995
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265677516
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265896056
+      }
+    ],
+    "3.17 Write property test for update idempotence in `tests/backend-crud-update.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153996
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265903843
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265980190
+      }
+    ],
+    "3.18 Write property test for update of a missing ID in `tests/backend-crud-update.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153997
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265986613
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266055450
+      }
+    ],
+    "3.19 Write property test for delete in `tests/backend-crud-delete.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265153999
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265677931
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265896926
+      }
+    ],
+    "3.20 Write property test for unsupported methods in `tests/backend-crud-errors.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154000
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265904319
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265980538
+      }
+    ],
+    "3.21 Write property test for no token or stack leakage in `tests/backend-crud-errors.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154001
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265986811
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266055775
+      }
+    ],
+    "3.22 Write unit test for unexpected errors in `tests/backend-crud-errors.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154002
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266061011
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266113099
+      }
+    ],
+    "4.1 Create `infra/lambda/lib/dynamo.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154005
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266157394
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266239900
+      }
+    ],
+    "4.2 Create the plain entity modules `infra/lambda/employees.mjs`, `job-listings.mjs`, `emails.mjs`, and `calendar.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154006
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266243741
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266335788
+      }
+    ],
+    "4.3 Create `infra/lambda/time-off.mjs` with the balance route": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154008
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266244267
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266336310
+      }
+    ],
+    "4.4 Create `infra/lambda/tickets.mjs` with the comments route": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154009
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266245064
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266337060
+      }
+    ],
+    "4.5 Write property test for the balance computation in `tests/backend-balance.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154011
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266341087
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266420619
+      }
+    ],
+    "4.6 Write property test for non-approved items in `tests/backend-balance.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154012
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266432690
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266500167
+      }
+    ],
+    "4.7 Write property test for comment appending in `tests/backend-comments.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154013
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266342088
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266421209
+      }
+    ],
+    "4.8 Write property test for invalid comments in `tests/backend-comments.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154014
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266433351
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266501002
+      }
+    ],
+    "4.9 Write unit test for a comment on a missing ticket in `tests/backend-comments.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154015
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266504072
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266546247
+      }
+    ],
+    "4.10 Write SDK-free import unit test in `tests/backend-import.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154016
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266342453
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266499206
+      }
+    ],
+    "5. Checkpoint: backend handlers green": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154017
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266549213
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266577038
+      }
+    ],
+    "6.1 Create the seed files `infra/seed/employees.json`, `job-listings.json`, `time-off.json`, `tickets.json`, `emails.json`, and `calendar.json`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154019
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266581648
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266686787
+      }
+    ],
+    "6.2 Create `infra/scripts/ddb-json.mjs` (DDB_Converter)": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154020
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266580975
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266686986
+      }
+    ],
+    "6.3 Write seed data unit tests in `tests/backend-seed.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154021
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266690890
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266748696
+      }
+    ],
+    "6.4 Write property test for converter batching in `tests/backend-ddb-json.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154022
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266691334
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266749364
+      }
+    ],
+    "6.5 Write property test for the attribute-value round-trip in `tests/backend-ddb-json.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154024
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266752601
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266796851
+      }
+    ],
+    "6.6 Write converter CLI unit tests in `tests/backend-ddb-json.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154025
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266799819
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266847857
+      }
+    ],
+    "7.1 Create `infra/cfn.yaml` with Cognito, tables, functions, IAM, and logs": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154027
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266851244
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266979268
+      }
+    ],
+    "7.2 Add the REST API to `infra/cfn.yaml`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154028
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266982122
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267089151
+      }
+    ],
+    "7.3 Write template structure tests in `tests/backend-template.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154029
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267092561
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267294522
+      }
+    ],
+    "7.4 Write the route consistency test in `tests/backend-template-routes.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154030
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267297408
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267348641
+      }
+    ],
+    "8. Checkpoint: template and data green": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154032
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267351704
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267376648
+      }
+    ],
+    "9.1 Create `infra/lib/aws-helpers.sh`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154033
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267380785
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267486073
+      }
+    ],
+    "9.2 Create `infra/lib/seed-lib.sh`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154034
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267381177
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267486643
+      }
+    ],
+    "9.3 Create `infra/deploy-infra.sh` with the pre-checks, the menu, and the Deploy action": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154035
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267490473
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267696948
+      }
+    ],
+    "9.4 Create `infra/reset-data.sh`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154036
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267491374
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267697764
+      }
+    ],
+    "9.5 Write script static tests in `tests/backend-scripts.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154037
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267701395
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267857054
+      }
+    ],
+    "10. Checkpoint: scripts in place": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154039
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267860141
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267893418
+      }
+    ],
+    "11.1 Add first-deploy seeding to `infra/deploy-infra.sh`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154040
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267898490
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268097959
+      }
+    ],
+    "11.2 Add the Delete all action to `infra/deploy-infra.sh`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154041
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268101883
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268259694
+      }
+    ],
+    "11.3 Update `README.md` with a backend section": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154042
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267899405
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268098468
+      }
+    ],
+    "11.4 Update `api-schema.json`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154043
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267897998
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268096960
+      }
+    ],
+    "11.5 Write repository static tests in `tests/backend-repo.test.mjs`": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154044
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268102702
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268260569
+      }
+    ],
+    "11.6 Extend `tests/backend-scripts.test.mjs` for seeding and Delete all": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154046
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268263935
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268367914
+      }
+    ],
+    "12. Final checkpoint": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265154048
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268370639
+      },
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268424187
+      }
+    ],
+    "1. Split frontend settings and support an app client without a secret": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797265349326
+      }
+    ],
+    "3. Build the Lambda registry, HTTP helpers, and pure CRUD core": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266154356
+      }
+    ],
+    "4. Add the DynamoDB adapter and the entity handlers": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266546265
+      }
+    ],
+    "6. Add seed data and the DynamoDB JSON converter": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797266847861
+      }
+    ],
+    "7. Write the CloudFormation template": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267348672
+      }
+    ],
+    "9. Write the deploy and reset scripts": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797267857067
+      }
+    ],
+    "11. Wire seeding and Delete all, then update the docs and the schema": [
+      {
+        "executionId": "1b3a14a8-22d0-4b3e-8743-67901859f4fb",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797268367917
+      }
+    ],
+    "13.1 Update `tests/backend-repo.test.mjs` to accept committed deploy values": [
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270190184
+      },
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270193639
+      },
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270273704
+      }
+    ],
+    "13.2 Update `README.md` for the committed `js/config.js`": [
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270190192
+      },
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270194241
+      },
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270274359
+      }
+    ],
+    "13.3 Checkpoint: committed config values": [
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270190219
+      },
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270277260
+      },
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270362322
+      }
+    ],
+    "13. Allow committed deploy values in js/config.js": [
+      {
+        "executionId": "229449ab-2fd2-4a5c-a393-910fb4354966",
+        "chatSessionId": "sess_b46ae9ef-ce7f-4adf-b216-31c53126d91a",
+        "timestamp": 1797270362328
+      }
+    ]
+  }
+}

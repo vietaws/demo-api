@@ -7,7 +7,14 @@
   },
   "servers": [
     {
-      "url": "https://pyql7o0tf5.execute-api.us-west-2.amazonaws.com/prod/"
+      "url": "https://{api_id}.execute-api.ap-southeast-1.amazonaws.com/prod/",
+      "description": "HR_API stage deployed by infra/deploy-infra.sh. Replace api_id with the ApiId stack output.",
+      "variables": {
+        "api_id": {
+          "default": "your-api-id",
+          "description": "API Gateway REST API ID"
+        }
+      }
     }
   ],
   "paths": {
@@ -56,9 +63,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
@@ -105,9 +110,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       }
@@ -129,13 +132,117 @@
         "responses": {
           "200": {
             "description": "Employee details"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
+          }
+        ]
+      },
+      "put": {
+        "description": "Update employee. Merges the body fields into the stored item; employee_id and created_at stay unchanged and updated_at is set.",
+        "operationId": "updateEmployee",
+        "parameters": [
+          {
+            "name": "employee_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated item",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Body is not valid JSON or not a JSON object",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
+          }
+        ]
+      },
+      "delete": {
+        "description": "Delete employee",
+        "operationId": "deleteEmployee",
+        "parameters": [
+          {
+            "name": "employee_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Deleted, empty body"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
           }
         ]
       }
@@ -151,9 +258,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
@@ -197,9 +302,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       }
@@ -221,13 +324,117 @@
         "responses": {
           "200": {
             "description": "Job details"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
+          }
+        ]
+      },
+      "put": {
+        "description": "Update job listing. Merges the body fields into the stored item; job_id and created_at stay unchanged and updated_at is set.",
+        "operationId": "updateJobListing",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated item",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Body is not valid JSON or not a JSON object",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
+          }
+        ]
+      },
+      "delete": {
+        "description": "Delete job listing",
+        "operationId": "deleteJobListing",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Deleted, empty body"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
           }
         ]
       }
@@ -243,9 +450,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
@@ -291,9 +496,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       }
@@ -309,9 +512,18 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "employee_id",
+            "in": "query",
+            "required": false,
+            "description": "When set, counts only approved requests of this employee and echoes employee_id in the response",
+            "schema": {
+              "type": "string"
+            }
           }
         ]
       }
@@ -333,18 +545,26 @@
         "responses": {
           "200": {
             "description": "Request details"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
       "put": {
-        "description": "Update time-off request",
+        "description": "Update time-off request. Merges the body fields into the stored item; request_id and created_at stay unchanged and updated_at is set.",
         "operationId": "updateTimeOffRequest",
         "parameters": [
           {
@@ -362,25 +582,80 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "properties": {
-                  "status": {
-                    "type": "string"
-                  }
-                }
+                "additionalProperties": true
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "Updated"
+            "description": "Updated item",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Body is not valid JSON or not a JSON object",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
+          }
+        ]
+      },
+      "delete": {
+        "description": "Delete time-off request",
+        "operationId": "deleteTimeOffRequest",
+        "parameters": [
+          {
+            "name": "request_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Deleted, empty body"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
           }
         ]
       }
@@ -396,9 +671,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
@@ -441,9 +714,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       }
@@ -465,13 +736,117 @@
         "responses": {
           "200": {
             "description": "Ticket details"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
+          }
+        ]
+      },
+      "put": {
+        "description": "Update ticket. Merges the body fields into the stored item; ticket_id and created_at stay unchanged and updated_at is set.",
+        "operationId": "updateTicket",
+        "parameters": [
+          {
+            "name": "ticket_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated item",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Body is not valid JSON or not a JSON object",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
+          }
+        ]
+      },
+      "delete": {
+        "description": "Delete ticket",
+        "operationId": "deleteTicket",
+        "parameters": [
+          {
+            "name": "ticket_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Deleted, empty body"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
           }
         ]
       }
@@ -515,9 +890,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       }
@@ -533,9 +906,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
@@ -578,9 +949,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       }
@@ -602,13 +971,117 @@
         "responses": {
           "200": {
             "description": "Email details"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
+          }
+        ]
+      },
+      "put": {
+        "description": "Update email. Merges the body fields into the stored item; message_id and created_at stay unchanged and updated_at is set.",
+        "operationId": "updateEmail",
+        "parameters": [
+          {
+            "name": "message_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated item",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Body is not valid JSON or not a JSON object",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
+          }
+        ]
+      },
+      "delete": {
+        "description": "Delete email",
+        "operationId": "deleteEmail",
+        "parameters": [
+          {
+            "name": "message_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Deleted, empty body"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
           }
         ]
       }
@@ -624,9 +1097,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
@@ -671,9 +1142,7 @@
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       }
@@ -695,18 +1164,26 @@
         "responses": {
           "200": {
             "description": "Event details"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
           }
         ]
       },
       "put": {
-        "description": "Update calendar event",
+        "description": "Update calendar event. Merges the body fields into the stored item; event_id and created_at stay unchanged and updated_at is set.",
         "operationId": "updateCalendarEvent",
         "parameters": [
           {
@@ -724,41 +1201,80 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": [
-                  "title",
-                  "start_time",
-                  "end_time"
-                ],
-                "properties": {
-                  "title": {
-                    "type": "string"
-                  },
-                  "start_time": {
-                    "type": "string",
-                    "format": "date-time"
-                  },
-                  "end_time": {
-                    "type": "string",
-                    "format": "date-time"
-                  },
-                  "location": {
-                    "type": "string"
-                  }
-                }
+                "additionalProperties": true
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "Updated"
+            "description": "Updated item",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Body is not valid JSON or not a JSON object",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
           }
         },
         "security": [
           {
-            "oauth2": [
-              "openid"
-            ]
+            "cognito": []
+          }
+        ]
+      },
+      "delete": {
+        "description": "Delete calendar event",
+        "operationId": "deleteCalendarEvent",
+        "parameters": [
+          {
+            "name": "event_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Deleted, empty body"
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cognito": []
           }
         ]
       }
@@ -766,17 +1282,22 @@
   },
   "components": {
     "securitySchemes": {
-      "oauth2": {
-        "type": "oauth2",
-        "flows": {
-          "authorizationCode": {
-            "authorizationUrl": "https://workshop-hr-415502534063.auth.us-west-2.amazoncognito.com/oauth2/authorize",
-            "tokenUrl": "https://workshop-hr-415502534063.auth.us-west-2.amazoncognito.com/oauth2/token",
-            "scopes": {
-              "openid": "OpenID Connect",
-              "email": "Email access",
-              "profile": "Profile access"
-            }
+      "cognito": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "Cognito ID token from the HR demo user pool, sent as Authorization: Bearer <id_token>. Validated by the API Gateway Cognito authorizer."
+      }
+    },
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "required": [
+          "message"
+        ],
+        "properties": {
+          "message": {
+            "type": "string"
           }
         }
       }

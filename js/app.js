@@ -2,7 +2,7 @@
 // Views: 'settings' (first-run or edit), 'signin', 'main'. Never log settings, tokens, or passwords.
 
 import { el, clear } from './dom.js';
-import { loadSettings, saveSettings, clearSettings, TOKEN_TYPE_KEY } from './config.js';
+import { loadSettings, saveSettings, clearSettings, TOKEN_TYPE_KEY } from './settings.js';
 import { loadSession, clearSession, saveSession, signIn, displayName, AuthError } from './auth.js';
 import { renderSettingsView } from './ui/settings-view.js';
 import { renderSignInView } from './ui/signin-view.js';

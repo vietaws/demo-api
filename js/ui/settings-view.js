@@ -1,10 +1,10 @@
-// Settings screen: API Base URL, Cognito region, Client ID, Client Secret.
+// Settings screen: API Base URL, Cognito region, Client ID, Client Secret (optional).
 // The view never touches storage. It validates input and reports results through callbacks;
 // the router (app.js) decides what to store and which screen to show next.
 // Never log field values (the Client Secret in particular).
 
 import { el, clear } from '../dom.js';
-import { validateSettings, regionFromUrl } from '../config.js';
+import { validateSettings, regionFromUrl } from '../settings.js';
 
 const FIELDS = [
   {
@@ -22,7 +22,14 @@ const FIELDS = [
     autocomplete: 'off',
   },
   { key: 'clientId', label: 'Client ID', type: 'text', autocomplete: 'off' },
-  { key: 'clientSecret', label: 'Client Secret', type: 'password', autocomplete: 'off', secret: true },
+  {
+    key: 'clientSecret',
+    label: 'Client Secret (optional)',
+    type: 'password',
+    autocomplete: 'off',
+    secret: true,
+    optional: true,
+  },
 ];
 
 const SECURITY_NOTICE =
@@ -71,7 +78,7 @@ export function renderSettingsView(container, options = {}) {
       autocomplete: field.autocomplete,
       autocapitalize: 'off',
       spellcheck: 'false',
-      required: true,
+      required: !field.optional,
       'aria-describedby': hintId,
       value: settings && settings[field.key] ? settings[field.key] : '',
     });

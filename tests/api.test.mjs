@@ -2,7 +2,7 @@ import { test, describe, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 
 import { apiGet, ApiError, buildUrl, pathFor, resetApiConfig } from '../js/api.js';
-import { TOKEN_TYPE_KEY } from '../js/config.js';
+import { TOKEN_TYPE_KEY } from '../js/settings.js';
 
 const BASE = 'https://abc123.execute-api.us-west-2.amazonaws.com/prod/';
 const FAR = Math.floor(Date.now() / 1000) + 3600;

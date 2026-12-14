@@ -1,0 +1,62 @@
+[
+  {
+    "job_id": "JOB-0001",
+    "title": "Senior Backend Engineer",
+    "department": "Engineering",
+    "location": "Singapore",
+    "description": "Build and run serverless APIs on AWS with Node.js and DynamoDB.",
+    "status": "open",
+    "created_at": "2026-01-15T02:00:00.000Z",
+    "updated_at": "2026-01-15T02:00:00.000Z"
+  },
+  {
+    "job_id": "JOB-0002",
+    "title": "Frontend Developer",
+    "department": "Engineering",
+    "location": "Ho Chi Minh City",
+    "description": "Develop accessible web interfaces with plain JavaScript and CSS.",
+    "status": "open",
+    "created_at": "2026-01-16T02:00:00.000Z",
+    "updated_at": "2026-01-16T02:00:00.000Z"
+  },
+  {
+    "job_id": "JOB-0003",
+    "title": "HR Coordinator",
+    "department": "Human Resources",
+    "location": "Hanoi",
+    "description": "Coordinate onboarding, benefits, and employee records.",
+    "status": "open",
+    "created_at": "2026-01-20T03:00:00.000Z",
+    "updated_at": "2026-01-20T03:00:00.000Z"
+  },
+  {
+    "job_id": "JOB-0004",
+    "title": "Payroll Specialist",
+    "department": "Finance",
+    "location": "Singapore",
+    "description": "Run monthly payroll and prepare compliance reports.",
+    "status": "closed",
+    "created_at": "2026-01-22T04:00:00.000Z",
+    "updated_at": "2026-02-10T04:00:00.000Z"
+  },
+  {
+    "job_id": "JOB-0005",
+    "title": "Sales Development Representative",
+    "department": "Sales",
+    "location": "Ho Chi Minh City",
+    "description": "Qualify inbound leads and book meetings for account executives.",
+    "status": "open",
+    "created_at": "2026-02-02T05:00:00.000Z",
+    "updated_at": "2026-02-02T05:00:00.000Z"
+  },
+  {
+    "job_id": "JOB-0006",
+    "title": "Marketing Intern",
+    "department": "Marketing",
+    "location": "Hanoi",
+    "description": "Support social media campaigns and event planning for six months.",
+    "status": "draft",
+    "created_at": "2026-02-05T06:00:00.000Z",
+    "updated_at": "2026-02-05T06:00:00.000Z"
+  }
+]

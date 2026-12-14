@@ -1,0 +1,62 @@
+[
+  {
+    "message_id": "MSG-0001",
+    "from": "mei.tan@example.com",
+    "to": ["aws@cloud.vn"],
+    "subject": "Welcome to the team",
+    "body": "Hi Linh, welcome aboard! Your onboarding schedule is attached to the calendar.",
+    "sent_at": "2026-01-05T03:00:00.000Z",
+    "created_at": "2026-01-05T03:00:00.000Z",
+    "updated_at": "2026-01-05T03:00:00.000Z"
+  },
+  {
+    "message_id": "MSG-0002",
+    "from": "minh.nguyen@example.com",
+    "to": ["aws@cloud.vn", "wei.lim@example.com"],
+    "subject": "Sprint planning moved",
+    "body": "Sprint planning moves to Tuesday 10:00 this week.",
+    "sent_at": "2026-02-02T01:30:00.000Z",
+    "created_at": "2026-02-02T01:30:00.000Z",
+    "updated_at": "2026-02-02T01:30:00.000Z"
+  },
+  {
+    "message_id": "MSG-0003",
+    "from": "aws@cloud.vn",
+    "to": ["minh.nguyen@example.com"],
+    "subject": "Leave request for Lunar New Year",
+    "body": "Hi Minh, I submitted an annual leave request for 16 to 20 February.",
+    "sent_at": "2026-01-20T02:10:00.000Z",
+    "created_at": "2026-01-20T02:10:00.000Z",
+    "updated_at": "2026-01-20T02:10:00.000Z"
+  },
+  {
+    "message_id": "MSG-0004",
+    "from": "mei.tan@example.com",
+    "to": ["minh.nguyen@example.com", "huy.pham@example.com", "arun.raj@example.com", "thu.le@example.com"],
+    "subject": "Benefits enrollment closes Friday",
+    "body": "Please confirm your benefits choices in the HR portal by Friday.",
+    "sent_at": "2026-02-09T02:00:00.000Z",
+    "created_at": "2026-02-09T02:00:00.000Z",
+    "updated_at": "2026-02-09T02:00:00.000Z"
+  },
+  {
+    "message_id": "MSG-0005",
+    "from": "huy.pham@example.com",
+    "to": ["arun.raj@example.com"],
+    "subject": "Q1 sales commission",
+    "body": "Your Q1 commission will be included in the April payroll.",
+    "sent_at": "2026-04-03T04:00:00.000Z",
+    "created_at": "2026-04-03T04:00:00.000Z",
+    "updated_at": "2026-04-03T04:00:00.000Z"
+  },
+  {
+    "message_id": "MSG-0006",
+    "from": "thu.le@example.com",
+    "to": ["aws@cloud.vn"],
+    "subject": "Tech blog post review",
+    "body": "Could you review the draft blog post about our serverless migration?",
+    "sent_at": "2026-04-06T07:00:00.000Z",
+    "created_at": "2026-04-06T07:00:00.000Z",
+    "updated_at": "2026-04-06T07:00:00.000Z"
+  }
+]

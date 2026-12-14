@@ -1,0 +1,92 @@
+[
+  {
+    "ticket_id": "TKT-0001",
+    "employee_id": "EMP-0001",
+    "title": "Laptop battery drains fast",
+    "description": "My laptop battery lasts under two hours after the latest update.",
+    "category": "IT",
+    "priority": "medium",
+    "status": "in_progress",
+    "comments": [
+      {
+        "comment": "Please bring the laptop to the IT desk on Friday.",
+        "author": "wei.lim@example.com",
+        "created_at": "2026-03-03T03:00:00.000Z"
+      }
+    ],
+    "created_at": "2026-03-02T02:00:00.000Z",
+    "updated_at": "2026-03-03T03:00:00.000Z"
+  },
+  {
+    "ticket_id": "TKT-0002",
+    "employee_id": "EMP-0001",
+    "title": "Update bank account for payroll",
+    "description": "I changed banks and need my salary paid to the new account from April.",
+    "category": "Payroll",
+    "priority": "high",
+    "status": "open",
+    "comments": [],
+    "created_at": "2026-03-18T02:00:00.000Z",
+    "updated_at": "2026-03-18T02:00:00.000Z"
+  },
+  {
+    "ticket_id": "TKT-0003",
+    "employee_id": "EMP-0004",
+    "title": "Expense report rejected",
+    "description": "My February travel expense report was rejected without a reason.",
+    "category": "Finance",
+    "priority": "medium",
+    "status": "resolved",
+    "comments": [
+      {
+        "comment": "The receipt was missing. Please attach it and resubmit.",
+        "author": "huy.pham@example.com",
+        "created_at": "2026-03-06T04:00:00.000Z"
+      }
+    ],
+    "created_at": "2026-03-05T04:00:00.000Z",
+    "updated_at": "2026-03-06T04:00:00.000Z"
+  },
+  {
+    "ticket_id": "TKT-0004",
+    "employee_id": "EMP-0005",
+    "title": "Cannot access CRM",
+    "description": "I get an access denied error when I open the CRM dashboard.",
+    "category": "IT",
+    "priority": "high",
+    "status": "open",
+    "comments": [],
+    "created_at": "2026-03-25T05:00:00.000Z",
+    "updated_at": "2026-03-25T05:00:00.000Z"
+  },
+  {
+    "ticket_id": "TKT-0005",
+    "employee_id": "EMP-0006",
+    "title": "Question about health insurance",
+    "description": "Does the company plan cover dental check-ups?",
+    "category": "Benefits",
+    "priority": "low",
+    "status": "resolved",
+    "comments": [
+      {
+        "comment": "Yes, one dental check-up per year is covered.",
+        "author": "mei.tan@example.com",
+        "created_at": "2026-02-12T06:00:00.000Z"
+      }
+    ],
+    "created_at": "2026-02-11T06:00:00.000Z",
+    "updated_at": "2026-02-12T06:00:00.000Z"
+  },
+  {
+    "ticket_id": "TKT-0006",
+    "employee_id": "EMP-0002",
+    "title": "New monitor for the team",
+    "description": "Request two extra monitors for the new engineers joining in May.",
+    "category": "Facilities",
+    "priority": "low",
+    "status": "open",
+    "comments": [],
+    "created_at": "2026-04-08T02:00:00.000Z",
+    "updated_at": "2026-04-08T02:00:00.000Z"
+  }
+]
