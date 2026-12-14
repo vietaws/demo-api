@@ -593,6 +593,23 @@
         "chatSessionId": "sess_e388af9d-486a-40a6-90bd-96521be6e667",
         "timestamp": 1797257651532
       }
+    ],
+    "17. Add `amplify.yml` for Amplify Hosting": [
+      {
+        "executionId": "8a4595c5-249e-4394-86c9-5df319eac59a",
+        "chatSessionId": "sess_e388af9d-486a-40a6-90bd-96521be6e667",
+        "timestamp": 1797262966550
+      },
+      {
+        "executionId": "8a4595c5-249e-4394-86c9-5df319eac59a",
+        "chatSessionId": "sess_e388af9d-486a-40a6-90bd-96521be6e667",
+        "timestamp": 1797262968237
+      },
+      {
+        "executionId": "8a4595c5-249e-4394-86c9-5df319eac59a",
+        "chatSessionId": "sess_e388af9d-486a-40a6-90bd-96521be6e667",
+        "timestamp": 1797262987736
+      }
     ]
   }
 }

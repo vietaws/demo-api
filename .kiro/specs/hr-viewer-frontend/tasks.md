@@ -159,6 +159,13 @@ Frontend only. Do not create or modify any backend, API Gateway, or Cognito reso
     - Confirm the repository root contains only the allowed items: `index.html`, `package.json`, `README.md`, `.gitignore`, `api-schema.json`, `css/`, `js/`, `tests/`, and `.kiro/` (plus git-ignored `node_modules/` if present).
     - _Requirements: 15.5, 17.1, 17.2, 17.3, 17.5_
 
+- [x] 17. Add `amplify.yml` for Amplify Hosting
+  - Create `amplify.yml` at the repository root with `version: 1`, `frontend.phases.build.commands` containing only a single `echo` no-build placeholder (no `preBuild`, no `npm install`), and `frontend.artifacts` with `baseDirectory: /` and `files` listing `index.html`, `css/**/*`, and `js/**/*`, so that `tests/`, `.kiro/`, `api-schema.json`, `README.md`, and `package.json` are not published.
+  - Reason: Amplify detected the root `package.json` and ran its default Node build, which failed with "Artifact directory doesn't exist: dist".
+  - `.gitignore` is unchanged. Do not edit `README.md`, `requirements.md`, or `design.md`.
+  - Unverified: the exact `files` list combined with `baseDirectory: /` has not been checked against AWS documentation. The first Amplify deploy is the test; if the artifact is wrong or empty, adjust the `files` patterns or `baseDirectory`.
+  - _Requirements: 17.1, 17.2, 17.3_
+
 ## Task Dependency Graph
 
 ```json
@@ -181,7 +188,8 @@ Frontend only. Do not create or modify any backend, API Gateway, or Cognito reso
     { "id": 14, "tasks": ["15"] },
     { "id": 15, "tasks": ["16.1", "16.2"] },
     { "id": 16, "tasks": ["16.3"] },
-    { "id": 17, "tasks": ["16.4"] }
+    { "id": 17, "tasks": ["16.4"] },
+    { "id": 18, "tasks": ["17"] }
   ]
 }
 ```
